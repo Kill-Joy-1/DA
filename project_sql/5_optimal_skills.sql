@@ -49,5 +49,3 @@ concentrate on job location remote or not with specified salaries
     demand_count DESC
     LIMIT 25;
 
-
-
